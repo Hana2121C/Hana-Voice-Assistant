@@ -1,0 +1,39 @@
+{
+  "id": "20260611_132118",
+  "title": "please open YouTube and search Ethiopia",
+  "date": "June 11, 2026 01:23 PM",
+  "messages": [
+    {
+      "role": "user",
+      "content": "please open YouTube and search Ethiopia"
+    },
+    {
+      "role": "assistant",
+      "content": "▶️ Searching YouTube for: please   and  ethiopia"
+    },
+    {
+      "role": "user",
+      "content": "please open telegram"
+    },
+    {
+      "role": "assistant",
+      "content": "✅ Opening Telegram!"
+    },
+    {
+      "role": "user",
+      "content": "please open YouTube and play songs"
+    },
+    {
+      "role": "assistant",
+      "content": "▶️ Searching YouTube for: please   and  songs"
+    },
+    {
+      "role": "user",
+      "content": "please open YouTube and search Teddy Afro"
+    },
+    {
+      "role": "assistant",
+      "content": "▶️ Searching YouTube for: please   and  teddy afro"
+    }
+  ]
+}

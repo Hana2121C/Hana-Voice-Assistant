@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hana — AI Voice Assistant</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">🎙️ Hana voice_Assistant </div>
+      <p class="logo-sub">Hana voice_Assistant</p>
+    </div>
+
+    <button class="new-chat-btn" onclick="newChat()">+ New Chat</button>
+
+    <!-- Chat History List -->
+    <div class="sidebar-section">
+      <p class="section-label">💬 Chat History</p>
+      <div id="historyList" class="history-list">
+        <p class="no-history">No chats yet</p>
+      </div>
+    </div>
+
+    <!-- Quick Commands -->
+    <div class="sidebar-section">
+      <p class="section-label">⚡ Quick Commands</p>
+      <button class="quick-btn" onclick="sendQuick('What time is it?')">🕐 Current Time</button>
+      <button class="quick-btn" onclick="sendQuick('Open Notepad')">📝 Open Notepad</button>
+      <button class="quick-btn" onclick="sendQuick('Search for latest news')">🌐 Search Web</button>
+      <button class="quick-btn" onclick="sendQuick('Tell me a joke')">😄 Tell a Joke</button>
+      <button class="quick-btn" onclick="sendQuick('Give me a fun fact')">🤓 Fun Fact</button>
+    </div>
+
+    <div class="sidebar-footer">
+      <p>Offline —</p>
+    </div>
+  </div>
+
+  <!-- Main Chat Area -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="header-info">
+        <div class="status-dot"></div>
+        <span id="chatTitle">{{ assistant_name }} is online</span>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" onclick="newChat()" title="New Chat">✏️</button>
+        <button class="icon-btn" onclick="clearChat()" title="Clear Chat">🗑️</button>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="chat-box" id="chatBox">
+      <div class="message aria">
+        <div class="avatar">A</div>
+        <div class="bubble">
+          Hi! I'm <strong>{{ assistant_name }}</strong>, your offline AI assistant.
+          Type or use 🎤 to speak. I work completely without internet!
+        </div>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <button class="mic-btn" id="micBtn" onclick="toggleMic()" title="Click to speak">🎤</button>
+      <input type="text" id="userInput"
+        placeholder="Type a message or click 🎤 to speak..."
+        onkeydown="if(event.key==='Enter') sendMessage()"
+        autocomplete="off"/>
+      <button class="send-btn" onclick="sendMessage()">➤</button>
+    </div>
+    <p class="mic-hint" id="micHint">Click 🎤 to speak</p>
+
+  </div>
+
+  <!-- History Modal -->
+  <div id="historyModal" class="modal hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Chat Session</h3>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "id": "20260608_091845",
+  "title": "please open YouTube and search first vid...",
+  "date": "June 08, 2026 12:13 PM",
+  "messages": [
+    {
+      "role": "user",
+      "content": "please open YouTube and search first video"
+    },
+    {
+      "role": "assistant",
+      "content": "▶️ Searching YouTube for: please   and  first video"
+    }
+  ]
+}

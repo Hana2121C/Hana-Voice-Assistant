@@ -1,0 +1,23 @@
+{
+  "id": "20260608_121504",
+  "title": "please YouTube and search Forest video",
+  "date": "June 08, 2026 12:15 PM",
+  "messages": [
+    {
+      "role": "user",
+      "content": "please YouTube and search Forest video"
+    },
+    {
+      "role": "assistant",
+      "content": "▶️ Searching YouTube for: please  and  forest video"
+    },
+    {
+      "role": "user",
+      "content": "please open calculator"
+    },
+    {
+      "role": "assistant",
+      "content": "✅ Opening Calculator!"
+    }
+  ]
+}

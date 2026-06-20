@@ -1,0 +1,23 @@
+{
+  "id": "20260608_133435",
+  "title": "please open YouTube and search the video",
+  "date": "June 08, 2026 01:35 PM",
+  "messages": [
+    {
+      "role": "user",
+      "content": "please open YouTube and search the video"
+    },
+    {
+      "role": "assistant",
+      "content": "▶️ Searching YouTube for: please   and  the video"
+    },
+    {
+      "role": "user",
+      "content": "please open calculator"
+    },
+    {
+      "role": "assistant",
+      "content": "✅ Opening Calculator!"
+    }
+  ]
+}
